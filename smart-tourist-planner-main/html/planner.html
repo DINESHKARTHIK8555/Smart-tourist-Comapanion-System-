@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Plan Your Trip</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>Plan Your Trip</h2>
+
+    <label>Select City:</label>
+    <select id="city">
+        <option>Hyderabad</option>
+        <option>Chennai</option>
+        <option>Delhi</option>
+        <option>Mumbai</option>
+        <option>Jaipur</option>
+        <option>Ooty</option>
+        <option>Munnar</option>
+        <option>Kochi</option>
+    </select>
+
+    <label>Number of Days:</label>
+    <input type="number" id="days" min="1" max="7" value="1">
+
+    <button onclick="generatePlan()">Generate Plan</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
